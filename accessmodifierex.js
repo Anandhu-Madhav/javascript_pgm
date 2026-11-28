@@ -27,7 +27,7 @@ let bal = new Bankaccount();
 bal.displayBalanace();
 */
 
-class Login{
+/*class Login{
     #checkpassword(){
         console.log("password is private");
 
@@ -40,4 +40,38 @@ class Login{
     }
 }
 let obj7 = new Login();
-obj7.loginUser()
+obj7.loginUser()*/
+
+//protected
+/*class Empployee{
+    constructor(){
+        this._salary = 3000;
+    }
+
+}
+class Manager extends Empployee
+displaysalary(){
+    consol.log("salary :",this._salary);
+}
+let emp = new Manager();
+emp.displaysalary();*/
+
+
+
+class Vehicle{
+    _engine(){
+        console.log("vehicle engine");
+    }
+}
+
+class car extends Vehicle{
+    start(){
+        this._engine();
+        console.log("car is ready");
+
+
+    }
+}
+
+let veh = new car();
+veh.start();
